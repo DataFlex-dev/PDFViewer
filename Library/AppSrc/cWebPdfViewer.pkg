@@ -1,0 +1,29 @@
+Use cWebIframe.pkg
+
+Class cWebPdfViewer is a cWebIFrame
+    
+    Procedure Construct_Object
+        Forward Send Construct_Object
+        
+        Set psJSClass to "df.WebPdfViewer"
+    End_Procedure
+    
+    Procedure LoadPDF String sUrl
+        String[] aParams
+        
+        Move ("ViewerJS/#../" + sUrl) to sUrl
+        Move sUrl to aParams[0]
+        
+        Send ClientAction "loadPdf" aParams
+    End_Procedure
+    
+    Procedure ClearViewer
+        WebSet psURL to ""
+    End_Procedure
+
+    Procedure End_Construct_Object
+        Forward Send End_Construct_Object
+
+    End_Procedure
+
+End_Class

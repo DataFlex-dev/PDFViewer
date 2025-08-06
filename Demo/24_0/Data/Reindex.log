@@ -1,0 +1,11 @@
+26-7-2017 11:41:06,818 - Verifying filelist C:\Appl\DataFlex 19.0\Usr\New\Data\Filelist.cfg
+26-7-2017 11:41:06,818 - Opening filelist C:\Appl\DataFlex 19.0\Usr\New\Data\Filelist.cfg
+26-7-2017 11:41:06,833 - Start reindexing
+26-7-2017 11:41:06,833 - No path specified for CodeType
+26-7-2017 11:41:06,833 - Added path C:\Appl\DataFlex 19.0\Usr\New\Data\ to original file name
+26-7-2017 11:41:06,833 - Opening C:\Appl\DataFlex 19.0\Usr\New\Data\CodeType as 253
+26-7-2017 11:41:06,849 - Reindexing CodeType
+26-7-2017 11:41:06,849 - No path specified for CodeMast
+26-7-2017 11:41:06,849 - Added path C:\Appl\DataFlex 19.0\Usr\New\Data\ to original file name
+26-7-2017 11:41:06,864 - Opening C:\Appl\DataFlex 19.0\Usr\New\Data\CodeMast as 254
+26-7-2017 11:41:06,864 - Reindexing CodeMast
