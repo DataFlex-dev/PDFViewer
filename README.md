@@ -10,7 +10,25 @@ There is a DataFlex Learning Center Course available where the DataFlex PDFViewe
 
 ## Library Information
 
-This repository contains a Library directory where the source for the PDFViewer library is, and the Demo directory where you can find three versions (for DataFlex 23.0, 24.0 and 25.0) of a demo workspace that uses the library.
+This repository contains a Library directory where the source for the PDFViewer library is, and the Demo directory where you can find four versions (for DataFlex 23.0, 24.0, 25.0 and 26.0) of a demo workspace that uses the library.
+
+The demo workspaces depend on the library through their `PdfViewer.sws` file. The library's `AppHtml` files (`PdfViewer` and `ViewerJS`) are only stored in the Library directory and are not duplicated in the demos (they are excluded in `.gitignore`).
+
+
+## PDF.js Version
+
+The viewer in `Library\AppHtml\ViewerJS` is the generic build of [pdf.js](https://github.com/mozilla/pdf.js) 6.5.438 (replacing the old ViewerJS based version). It contains only the files needed to run the viewer:
+
+| Folder | Content |
+| ------ | ------- |
+| `build` | `pdf.mjs`, `pdf.worker.mjs`, `pdf.sandbox.mjs`, `pdf.renderer.mjs` |
+| `web` | `viewer.html`, `viewer.mjs`, `viewer.css` and the `cmaps`, `iccs`, `images`, `locale`, `standard_fonts` and `wasm` folders |
+
+`ViewerJS\index.html` is a small entry page that keeps the original url format (`ViewerJS/#<url>`) working. It forwards to `web/viewer.html?file=<url>`, which is the format the pdf.js viewer expects. `cWebPdfViewer` therefore did not need to change how it loads a PDF.
+
+Note: the viewer shows PDF documents only, the ODF support of the old ViewerJS (webodf) has been removed.
+
+To update pdf.js, build the generic version of pdf.js (`gulp generic`) and replace the files listed above with the new build.
 
 
 ## IIS Configuration (MIME types)
@@ -51,4 +69,4 @@ If your `web.config` already has a `<system.webServer>` element at that level, a
 
 | Product  | Version           |
 | -------- | ----------------- |
-| DataFlex | 23.0, 24.0, 25.0  |
+| DataFlex | 23.0, 24.0, 25.0, 26.0 |
