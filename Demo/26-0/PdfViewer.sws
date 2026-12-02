@@ -1,0 +1,11 @@
+{
+    "dependencies": [
+        "../../Library/cWebPdfViewer_26_0.sws",
+        "DataFlex-dev/Web UI Server#1.0.56",
+        "DataFlex-dev/Web UI Material Theme#1.0.4"
+    ],
+    "df": 26.0,
+    "projects": [
+        "WebApp.src"
+    ]
+}
