@@ -23,7 +23,8 @@ df.WebPdfViewer = function WebPdfViewer(sName, oParent){
 
 df.defineClass("df.WebPdfViewer", "df.WebIFrame",{
     loadPdf : function(sUrl) {
-        this.set_psUrl(sUrl);
+        // sUrl is relative to AppHtml; viewer.html lives in ViewerJS/web/, hence the ../../
+        this.set_psUrl("ViewerJS/web/viewer.html?file=" + encodeURIComponent("../../" + sUrl));
     },
 
     set_psUrl : async function(sUrl) {
