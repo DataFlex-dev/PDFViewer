@@ -11,7 +11,7 @@ Class cWebPdfViewer is a cWebIFrame
     Procedure LoadPDF String sUrl
         String[] aParams
         
-        // The JavaScript side builds the viewer url (ViewerJS/web/viewer.html?file=...)
+        Move ("ViewerJS/#../" + sUrl) to sUrl
         Move sUrl to aParams[0]
         
         Send ClientAction "loadPdf" aParams
