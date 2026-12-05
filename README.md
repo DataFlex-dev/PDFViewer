@@ -14,6 +14,19 @@ This repository contains a Library directory where the source for the PDFViewer 
 
 The demo workspaces depend on the library through their `PdfViewer.sws` file. The library's `AppHtml` files (`PdfViewer` and `ViewerJS`) are only stored in the Library directory and are not duplicated in the demos (they are excluded in `.gitignore`).
 
+### Running the demos
+
+Before running a demo, the library's web files need to be available in the demo's `AppHtml` folder. Add these two folders from `Library\AppHtml` to the `AppHtml` folder of the demo workspace you want to run (for example `Demo\26-0\AppHtml`):
+
+| Folder | Purpose |
+| ------ | ------- |
+| `PdfViewer` | `WebPdfViewer.js` and `WebPdfViewer.css`, the client side of the `cWebPdfViewer` class |
+| `ViewerJS` | the pdf.js viewer that displays the PDF |
+
+For DataFlex 26.0, the WebUI package must also be added to the demo workspace. Adding it automatically creates a `WebUI` folder in the demo's `AppHtml` folder.
+
+Then make sure the demo's `web.config` contains the MIME type mappings described in [IIS Configuration (MIME types)](#iis-configuration-mime-types), compile the demo and run it.
+
 
 ## PDF.js Version
 
