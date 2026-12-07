@@ -23,9 +23,27 @@ Before running a demo, the library's web files need to be available in the demo'
 | `PdfViewer` | `WebPdfViewer.js` and `WebPdfViewer.css`, the client side of the `cWebPdfViewer` class |
 | `ViewerJS` | the pdf.js viewer that displays the PDF |
 
-For DataFlex 26.0, the WebUI package must also be added to the demo workspace. Adding it automatically creates a `WebUI` folder in the demo's `AppHtml` folder.
+For DataFlex 26.0, the WebUI package must also be added to the demo workspace. Adding it automatically creates a `WebUI` folder in the demo's `AppHtml` folder. For pre-26.0 workspaces, make sure the DfEngine folder is part of your workspace's AppHtml.
 
-Then make sure the demo's `web.config` contains the MIME type mappings described in [IIS Configuration (MIME types)](#iis-configuration-mime-types), compile the demo and run it.
+Then review the demo's `web.config` as it contains the MIME type mappings described in [IIS Configuration (MIME types)](#iis-configuration-mime-types), compile the demo and run it.
+
+
+### Using PDFViewer in your workspaces
+
+1. Add the appropriate version of the cWebPdfViewer workspace as a library to your workspace, or, for DataFlex 26.0 and later, add the PDFViewer package 
+
+For workspaces prior to 26.0:
+2. Copy the contents of the Library's AppHtml folder to your workspace's AppHtml folder
+3. Make sure the DfEngine folder is part of your workspace's AppHtml
+3. Update your Index.html with the following lines:
+
+	<!-- WebPdfViewer -->
+	<script src="PdfViewer/WebPdfViewer.js"></script>
+	<link rel="stylesheet" type="text/css" href="PdfViewer/WebPdfViewer.css"/>
+
+4. Review the workspaces's `web.config` to contain the MIME type mappings described in [IIS Configuration (MIME types)](#iis-configuration-mime-types)
+
+Have a look at the code in the demo workspace (Dashboard.vw) for in-code usage.
 
 
 ## PDF.js Version
