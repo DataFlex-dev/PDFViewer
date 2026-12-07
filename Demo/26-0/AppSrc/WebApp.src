@@ -24,7 +24,7 @@ Object oApplication is a cApplication
 End_Object
 
 Object oWebApp is a cWebApp
-    Set psTheme to "Df_Flat_Touch"
+    Set psTheme to "Df_Material"
     Set peAlignView to alignCenter
     
     // It is important to set this so that all views will default
