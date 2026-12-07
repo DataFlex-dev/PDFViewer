@@ -1,13 +1,16 @@
 {
     "dependencies": {
+        "DataFlex-dev/PDFViewer": {
+            "ref": "1.0.0"
+        },
         "DataFlex-dev/Web UI": {
-            "ref": "1.0.56"
+            "ref": "1.0.57"
         },
         "DataFlex-dev/Web UI Material Theme": {
             "ref": "1.0.4"
         },
         "DataFlex-dev/Web UI Server": {
-            "ref": "1.0.56"
+            "ref": "1.0.57"
         }
     },
     "lockVersion": "1.0.0"

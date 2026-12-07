@@ -1,8 +1,8 @@
 {
     "dependencies": [
-        "../../Library/cWebPdfViewer.sws",
-        "DataFlex-dev/Web UI Server#1.0.56",
-        "DataFlex-dev/Web UI Material Theme#1.0.4"
+        "DataFlex-dev/PDFViewer#1.0.0",
+        "DataFlex-dev/Web UI Material Theme#1.0.4",
+        "DataFlex-dev/Web UI Server#1.0.57"
     ],
     "df": 26.0,
     "projects": [
