@@ -1,0 +1,8 @@
+{
+    "dependencies": {
+        "DataFlex-dev/Web UI": {
+            "ref": "1.0.57"
+        }
+    },
+    "lockVersion": "1.0.0"
+}
