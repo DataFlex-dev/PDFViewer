@@ -1,0 +1,19 @@
+{
+    "dependencies": [
+        "DataFlex-dev/Web UI#~1.0.42"
+    ],
+    "description": "PdfViewer Library",
+    "df": 26.0,
+    "package": {
+        "install": [
+            "${AppHtml}\\ViewerJS",
+            "${AppHtml}\\PdfViewer"
+        ],
+        "license": "BSD-3-Clause",
+        "licenseFile": "LICENSE",
+        "version": "1.0.0"
+    },
+    "studio": {
+        "DefaultFormHeight": 12
+    }
+}

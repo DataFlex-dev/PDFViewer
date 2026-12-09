@@ -6,7 +6,11 @@
 **.exe
 **.log
 **/IdeSrc/*
+**/apphtml/WebUI/*
 **/LoginEncryptionKey.inc
+**/Data/*.cch
+**/Data/*.k*
+**/DfPkg/*
 Demo/Programs/**.dll
 Demo/AppHtml/CssThemes
 Demo/AppHtml/DfEngine
